@@ -22,7 +22,8 @@ pipewire pipewire-alsa pipewire-pulse pipewire-jack pavucontrol wireplumber
 Components
 ```
 ripgrep playerctl gradience-git adw-gtk3-git jq eww-tray-wayland-git \
-polkit-gnome swww-git gtklock-git pamixer cliphist grimblast-git gnome-control-center \kitty thunar thunar-archive-plugin file-roller xdg-user-dirs \
+polkit-gnome swww-git gtklock-git pamixer cliphist grimblast-git gnome-control-center \
+kitty thunar thunar-archive-plugin file-roller xdg-user-dirs \
 wf-recorder dbus-python python-gobject python-requests python-jinja \
 python-material-color-utilities zenity socat
 ```
