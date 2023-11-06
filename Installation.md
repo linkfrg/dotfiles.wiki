@@ -1,12 +1,12 @@
 ## Install dependencies
 Hyprland on Nvidia
 ```
-hyprland-nvidia-git libva-nvidia-driver-git nvidia-dkms
+hyprland-nvidia libva-nvidia-driver-git nvidia-dkms
 ```
 
 Hyprland on not Nvidia
 ```
-hyprland-git
+hyprland
 ```
 
 Hyprland deps
@@ -38,7 +38,6 @@ ttf-jetbrains-mono ttf-nerd-fonts-symbols papirus-icon-theme
 ```
 git clone https://github.com/linkfrg/dotfiles.git
 cp -R dotfiles/.config/* ~/.config/
-cp -R dotfiles/.wallpaper/ ~/.wallpaper
 ```
 
 ## Setup gtk theme, icon theme and font
