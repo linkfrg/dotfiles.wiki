@@ -1,4 +1,4 @@
-This a cheat sheet with all keybindings
+This a cheat sheet with some keybindings
 
 ## eww
 | Bind | Action |
@@ -11,6 +11,8 @@ This a cheat sheet with all keybindings
 | Super + U | Color Picker |
 
 ## Software
+| Bind | Action |
+| ---- | ------ |
 | Super + Q | Open Kitty |
 | Super + L | Lock screen |
 | Super + E | Open Thunar |
@@ -18,9 +20,16 @@ This a cheat sheet with all keybindings
 | PRINT SCREEN | Make fullscreen screenshot |
 
 ## Launcher
+| Bind | Action |
+| ---- | ------ |
 | `Right click` on app from `All apps` list | pin app |
 | `Right click` on app from `Pinned` list | unpin app |
 
 ## Windows
-|  |  |
-|  |  |
+| Bind | Action |
+| ---- | ------ |
+| `Super` + `C` | Close window |
+| `Super` + `Shift` + `M` | Force quit Hyprland |
+| `F11` | Make window fullscreen |
+| `Super` + `G` | Center window |
+| `Super` + `D` | Pin window |
