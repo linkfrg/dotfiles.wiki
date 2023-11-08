@@ -3,21 +3,21 @@ This a cheat sheet with some keybindings
 ## eww
 | Bind | Action |
 | ---- | ------ |
-| Super + F | Select wallpaper |
-| Super + Shift + F | Generate wallpaper from accent color |
-| Super + Z | Toggle Launcher |
-| Super + X | Toggle Control Center |
-| Super + M | Toggle Powermenu |
-| Super + U | Color Picker |
+| `Super` + `F` | Select wallpaper |
+| `Super` + `Shift` + `F` | Generate wallpaper from accent color |
+| `Super` + `Z` | Toggle Launcher |
+| `Super` + `X` | Toggle Control Center |
+| `Super` + `M` | Toggle Powermenu |
+| `Super` + `U` | Color Picker |
 
 ## Software
 | Bind | Action |
 | ---- | ------ |
-| Super + Q | Open Kitty |
-| Super + L | Lock screen |
-| Super + E | Open Thunar |
-| Super + Shift + S | Make screenshot from area |
-| PRINT SCREEN | Make fullscreen screenshot |
+| `Super` + `Q` | Open Kitty |
+| `Super` + `L` | Lock screen |
+| `Super` + `E` | Open Thunar |
+| `Super` + `Shift` + `S` | Make screenshot from area |
+| `Print screen` | Make fullscreen screenshot |
 
 ## Launcher
 | Bind | Action |
