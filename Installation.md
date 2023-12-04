@@ -1,17 +1,12 @@
 ## Install dependencies
-Hyprland on Nvidia
+Hyprland
 ```
-hyprland-nvidia libva-nvidia-driver-git nvidia-dkms
-```
-
-Hyprland on not Nvidia
-```
-hyprland
+hyprland xdg-desktop-portal-hyprland xorg-xwayland qt5-wayland qt6-wayland qt5ct qt6ct libva linux-headers 
 ```
 
-Hyprland deps
+If you use nvidia install also
 ```
-xdg-desktop-portal-hyprland xorg-xwayland qt5-wayland qt6-wayland qt5ct qt6ct libva linux-headers 
+libva-nvidia-driver-git
 ```
 
 Pipewire
