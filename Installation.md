@@ -16,16 +16,11 @@ pipewire pipewire-alsa pipewire-pulse pipewire-jack pavucontrol wireplumber
 
 Components
 ```
-ripgrep playerctl gradience-git adw-gtk3-git jq eww-tray-wayland-git \
-polkit-gnome swww gtklock pamixer grimblast-git gnome-control-center \
+ignis \
+polkit-gnome swaylock-effects pamixer grimblast-git \
 kitty thunar thunar-archive-plugin file-roller xdg-user-dirs \
-wf-recorder dbus-python python-gobject python-requests python-jinja \
-python-material-color-utilities zenity socat hyprpicker-git wget bc
-```
-
-
-Fonts and icons
-```
+python-gobject python-requests python-jinja python-materialyoucolor python-pillow \
+gst-plugin-pipewire gst-plugins-good gst-plugins-ugly networkmanager \
 ttf-jetbrains-mono ttf-nerd-fonts-symbols papirus-icon-theme
 ```
 
@@ -33,18 +28,7 @@ ttf-jetbrains-mono ttf-nerd-fonts-symbols papirus-icon-theme
 ```
 git clone https://github.com/linkfrg/dotfiles.git
 cp -R dotfiles/.config/* ~/.config/
-```
-
-## Setup gtk theme, icon theme and font
-```
-gsettings set org.gnome.desktop.interface gtk-theme adw-gtk3
-gsettings set org.gnome.desktop.interface icon-theme Papirus
-gsettings set org.gnome.desktop.interface font-name "JetBrains Mono Regular 11"
-```
-
-## Enable pipewire
-```
-systemctl --user enable --now pipewire.service pipewire.socket pipewire-pulse.service wireplumber.service
+cp -R dotfiles/Material ~/.local/share/themes
 ```
 
 ## User dirs
