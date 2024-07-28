@@ -19,7 +19,7 @@ Components
 ignis \
 polkit-gnome swaylock-effects pamixer grimblast-git \
 kitty thunar thunar-archive-plugin file-roller xdg-user-dirs \
-python-gobject python-requests python-jinja python-materialyoucolor python-pillow \
+python-requests python-jinja python-materialyoucolor python-pillow \
 gst-plugin-pipewire gst-plugins-good gst-plugins-ugly networkmanager \
 ttf-jetbrains-mono ttf-nerd-fonts-symbols papirus-icon-theme
 ```
