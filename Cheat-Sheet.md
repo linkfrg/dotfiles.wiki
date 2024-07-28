@@ -3,12 +3,9 @@ This a cheat sheet with some keybindings
 ## eww
 | Bind | Action |
 | ---- | ------ |
-| `Super` + `F` | Select wallpaper |
-| `Super` + `Shift` + `F` | Generate wallpaper from accent color |
-| `Super` + `Z` | Toggle Launcher |
-| `Super` + `X` | Toggle Control Center |
+| `Super` +  X` | Toggle Launcher |
 | `Super` + `M` | Toggle Powermenu |
-| `Super` + `U` | Color Picker |
+| `Alt` + `F4`  | Toggle Powermenu |
 
 ## Software
 | Bind | Action |
@@ -19,11 +16,6 @@ This a cheat sheet with some keybindings
 | `Super` + `Shift` + `S` | Make screenshot from area |
 | `Print screen` | Make fullscreen screenshot |
 
-## Launcher
-| Bind | Action |
-| ---- | ------ |
-| `Right click` on app from `All apps` list | pin app |
-| `Right click` on app from `Pinned` list | unpin app |
 
 ## Windows
 | Bind | Action |
