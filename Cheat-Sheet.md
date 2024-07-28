@@ -1,11 +1,11 @@
 This a cheat sheet with some keybindings
 
-## eww
+## Ignis
 | Bind | Action |
 | ---- | ------ |
-| `Super` +  X` | Toggle Launcher |
+| `Super` + `X` | Toggle Launcher |
 | `Super` + `M` | Toggle Powermenu |
-| `Alt` + `F4`  | Toggle Powermenu |
+| `Alt` +  `F4` | Toggle Powermenu |
 
 ## Software
 | Bind | Action |
