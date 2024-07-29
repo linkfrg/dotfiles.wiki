@@ -26,7 +26,7 @@ ttf-jetbrains-mono ttf-nerd-fonts-symbols papirus-icon-theme
 
 ## Clone repo and configs
 ```
-git clone https://github.com/linkfrg/dotfiles.git
+git clone https://github.com/linkfrg/dotfiles.git --depth 1
 cp -R dotfiles/.config/* ~/.config/
 cp -R dotfiles/Material ~/.local/share/themes
 ```
