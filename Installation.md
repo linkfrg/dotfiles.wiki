@@ -16,7 +16,7 @@ pipewire pipewire-alsa pipewire-pulse pipewire-jack pavucontrol wireplumber
 
 Components
 ```
-ignis dart-sass \
+ignis dart-sass nm-connection-editor \
 polkit-gnome swaylock-effects pamixer grimblast-git \
 kitty thunar thunar-archive-plugin file-roller xdg-user-dirs \
 python-requests python-jinja python-materialyoucolor python-pillow \
