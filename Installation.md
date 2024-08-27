@@ -6,7 +6,7 @@ hyprland xdg-desktop-portal-hyprland xorg-xwayland qt5-wayland qt6-wayland qt5ct
 
 If you use nvidia install also
 ```
-libva-nvidia-driver-git
+libva-nvidia-driver
 ```
 
 Pipewire
